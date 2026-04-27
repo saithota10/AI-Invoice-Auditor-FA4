@@ -1,0 +1,97 @@
+{
+  "invoice_file": "INV_EN_001.pdf",
+  "invoice_data": {
+    "invoice_number": "INV-1001",
+    "invoice_date": "2025-03-14",
+    "vendor_name": "Global Logistics Ltd",
+    "vendor_id": "",
+    "po_number": "PO-1001",
+    "billing_address": "12 Harbor Street, London, UK",
+    "currency": "USD",
+    "line_items": [
+      {
+        "item_code": "SKU-001",
+        "description": "Pallet Wrapping Film",
+        "qty": 50.0,
+        "unit_price": 12.0,
+        "amount": 600.0,
+        "currency": "USD"
+      },
+      {
+        "item_code": "SKU-002",
+        "description": "Industrial Gloves",
+        "qty": 120.0,
+        "unit_price": 3.5,
+        "amount": 420.0,
+        "currency": "USD"
+      },
+      {
+        "item_code": "SKU-003",
+        "description": "Safety Helmets",
+        "qty": 30.0,
+        "unit_price": 15.0,
+        "amount": 450.0,
+        "currency": "USD"
+      }
+    ],
+    "subtotal": 1470.0,
+    "tax_amount": 147.0,
+    "total_amount": 1617.0,
+    "due_date": "",
+    "original_language": "en",
+    "raw_text": "Global Logistics Ltd \n12 Harbor Street, London, UK \n \nInvoice No: INV-1001 \nInvoice Date: 14 March 2025 \nPO Reference: PO-1001 \n \n---------------------------------------------------- \nItem Code | Description            | Qty | Unit | Total \n---------------------------------------------------- \nSKU-001   | Pallet Wrapping Film   | 50  | 12.00| 600.00 \nSKU-002   | Industrial Gloves      |120  | 3.50 | 420.00 \nSKU-003   | Safety Helmets         | 30  |15.00 | 450.00 \n---------------------------------------------------- \nSubtotal: $1470.00 \nTax (10%): $147.00 \nTotal: $1617.00 \n---------------------------------------------------- \n"
+  },
+  "validation_result": {
+    "po_number": "PO-1001",
+    "is_valid": false,
+    "missing_fields": [],
+    "line_discrepancies": [
+      {
+        "field": "unit_price (SKU-002)",
+        "invoice_value": "3.5",
+        "erp_value": "3.0",
+        "severity": "high"
+      },
+      {
+        "field": "total_amount",
+        "invoice_value": "1617.0",
+        "erp_value": "1410.0",
+        "severity": "high"
+      }
+    ],
+    "warnings": [],
+    "translation_confidence": 1.0,
+    "recommendation": "REJECT - Discrepancies found"
+  },
+  "status": "rejected",
+  "completeness_result": {
+    "is_complete": true,
+    "completeness_score": 0.9,
+    "missing_required": [],
+    "missing_optional": [
+      "due_date"
+    ],
+    "present_fields": [
+      "invoice_number",
+      "invoice_date",
+      "vendor_name",
+      "po_number",
+      "line_items",
+      "total_amount",
+      "currency",
+      "tax_amount",
+      "billing_address"
+    ]
+  },
+  "translation_notes": "",
+  "generated_at": "2026-04-27T06:20:24.452401+00:00",
+  "report_assets": {
+    "markdown": "/home/labuser/Desktop/project/AI Invoice Auditor (FA4)/reports/report_INV-1001_20260427_062024.md",
+    "json": "/home/labuser/Desktop/project/AI Invoice Auditor (FA4)/reports/report_INV-1001_20260427_062024.json",
+    "html": "/home/labuser/Desktop/project/AI Invoice Auditor (FA4)/reports/report_INV-1001_20260427_062024.html",
+    "csv": "/home/labuser/Desktop/project/AI Invoice Auditor (FA4)/reports/report_INV-1001_20260427_062024.csv",
+    "pdf": "/home/labuser/Desktop/project/AI Invoice Auditor (FA4)/reports/report_INV-1001_20260427_062024.pdf"
+  },
+  "review_history": [],
+  "human_decision": ""
+}

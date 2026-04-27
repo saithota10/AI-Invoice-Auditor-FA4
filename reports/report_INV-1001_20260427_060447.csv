@@ -1,0 +1,3 @@
+invoice_number,invoice_date,vendor_name,po_number,currency,total_amount,status,recommendation,translation_confidence,completeness_score,missing_required,warnings,discrepancy_field,invoice_value,erp_value,severity
+INV-1001,2025-03-14,Global Logistics Ltd,PO-1001,USD,1617.0,invalid,REJECT - Discrepancies found,1.0,0.9,,,unit_price (SKU-002),3.5,3.0,high
+INV-1001,2025-03-14,Global Logistics Ltd,PO-1001,USD,1617.0,invalid,REJECT - Discrepancies found,1.0,0.9,,,total_amount,1617.0,1410.0,high

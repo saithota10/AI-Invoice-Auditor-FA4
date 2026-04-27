@@ -1,0 +1,2 @@
+invoice_number,invoice_date,vendor_name,po_number,currency,total_amount,status,recommendation,translation_confidence,completeness_score,missing_required,warnings,discrepancy_field,invoice_value,erp_value,severity
+INV-1002,2025-04-20,BlueOcean Transport Co.,PO-1002,USD,275.0,valid,APPROVE,1.0,0.9,,,,,,

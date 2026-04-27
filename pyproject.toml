@@ -1,0 +1,49 @@
+[project]
+name = "ai-invoice-auditor"
+version = "0.1.0"
+description = "AI-powered multilingual invoice processing and validation system"
+readme = "readme.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "litellm>=1.40.0",
+    "pydantic>=2.0.0",
+    "langgraph>=0.2.0",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langfuse>=2.0.0",
+    "faiss-cpu>=1.7.0",
+    "sentence-transformers>=3.0.0",
+    "pymupdf>=1.24.0",
+    "pytesseract>=0.3.10",
+    "Pillow>=10.0.0",
+    "python-docx>=1.1.0",
+    "streamlit>=1.38.0",
+    "llm-guard>=0.3.0",
+    "numpy>=1.26.0",
+    "langdetect>=1.0.9",
+    "transformers>=4.45.0",
+    "sentencepiece>=0.2.0",
+    "sacremoses>=0.1.1",
+    "python-dotenv>=1.0.1",
+    "boto3>=1.35.0",
+    "pytest>=8.3.0",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pyrefly]
+python_version = "3.11"
+
+[tool.hatch.build.targets.wheel]
+packages = ["invoice_auditor"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

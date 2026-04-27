@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Invoice Audit Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; color: #1f2937; }
+    h1, h2 { color: #0f172a; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 0.5rem; text-align: left; }
+    th { background: #e2e8f0; }
+    .meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1rem; margin-bottom: 1rem; }
+    .card { background: #f8fafc; border: 1px solid #cbd5e1; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; }
+    pre { white-space: pre-wrap; background: #f8fafc; border: 1px solid #cbd5e1; padding: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Invoice Audit Report</h1>
+  <div class="card meta">
+    <div><strong>Invoice Number:</strong> INV-1002</div>
+    <div><strong>Invoice Date:</strong> 2025-04-20</div>
+    <div><strong>Vendor:</strong> BlueOcean Transport Co.</div>
+    <div><strong>PO Number:</strong> PO-1002</div>
+    <div><strong>Currency:</strong> USD</div>
+    <div><strong>Total Amount:</strong> 275.0</div>
+    <div><strong>Status:</strong> APPROVE</div>
+    <div><strong>Translation Confidence:</strong> 1.00</div>
+  </div>
+  <h2>Completeness</h2>
+  <div class="card">
+    <p><strong>Score:</strong> 0.9</p>
+    <p><strong>Missing Required:</strong> None</p>
+    <p><strong>Missing Optional:</strong> due_date</p>
+  </div>
+  <h2>Discrepancies</h2>
+  <table>
+    <thead>
+      <tr><th>Field</th><th>Invoice Value</th><th>ERP Value</th><th>Severity</th></tr>
+    </thead>
+    <tbody><tr><td colspan='4'>None</td></tr></tbody>
+  </table>
+  <h2>Warnings</h2>
+  <ul><li>None</li></ul>
+  <h2>Translation Notes</h2>
+  <div class="card">None</div>
+  <h2>Markdown Copy</h2>
+  <pre># Invoice Validation Report
+
+## 1. Invoice Summary
+
+**Invoice Number:** INV-1002  
+**Invoice Date:** 20 April 2025  
+**Vendor Name:** BlueOcean Transport Co.  
+**Vendor ID:** Not provided  
+**PO Number:** PO-1002  
+**Billing Address:** 45 Seaport Avenue, New York, USA  
+**Currency:** USD  
+
+**Line Items:**
+- **Item Code:** Not provided
+- **Description:** Container Seals
+- **Quantity:** 200 units
+- **Unit Price:** $1.25
+- **Amount:** $250.00
+- **Subtotal:** $250.00
+- **Tax (10%):** $25.00
+- **Total Amount Due:** $275.00
+
+## 2. Missing Fields
+
+- **Vendor ID:** Not provided
+- **Due Date:** Not provided
+
+## 3. Line-Item Discrepancies
+
+- **Item Code:** Not provided
+- **Line Item Amount Calculation:** 
+  - **Calculation:** Quantity (200) * Unit Price ($1.25) = $250.00
+  - **Subtotal:** Matches the calculated amount ($250.00)
+  - **Tax Amount:** Matches the calculated tax (10% of $250.00 = $25.00)
+  - **Total Amount Due:** Matches the calculated total ($250.00 + $25.00 = $275.00)
+
+No discrepancies found in line items.
+
+## 4. Translation Confidence
+
+- **Translation Confidence:** 1.0 (High confidence in the accuracy of the text translation)
+
+## 5. Final Recommendation
+
+**Recommendation:** APPROVE
+
+The invoice appears to be accurate and complete based on the provided data and validation results. All line items and calculations are consistent, and there are no missing fields that would impact the approval process. The translation confidence is high, indicating that the text is accurately represented.
+
+---
+
+**Prepared by:** [Your Name]  
+**Date:** [Current Date]</pre>
+</body>
+</html>

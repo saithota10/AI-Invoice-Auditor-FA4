@@ -1,0 +1,12 @@
+{
+  "invoice_number": true,
+  "invoice_date": true,
+  "vendor_name": true,
+  "po_number": true,
+  "line_items": true,
+  "total_amount": true,
+  "currency": true,
+  "tax_amount": false,
+  "due_date": false,
+  "billing_address": false
+}
